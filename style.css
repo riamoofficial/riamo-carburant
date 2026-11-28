@@ -53,3 +53,6 @@ html,body,button,input,select,h1,h2,b,small,.pr,.place,.status,.drawer a,.st,.sw
   font-family:'Roboto','Iceland',system-ui,sans-serif;
 }
 .pr{font-weight:700;font-size:2.3rem}
+
+/* Espace en bas pour ne pas être gêné par le badge Netlify */
+main{padding-bottom:140px}
