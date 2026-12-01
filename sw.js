@@ -1,6 +1,2 @@
-self.options = {
-    "domain": "3nbf4.com",
-    "zoneId": 12311830
-}
-self.lary = ""
-importScripts('https://3nbf4.com/act/files/service-worker.min.js?r=sw')
+self.addEventListener("install", () => self.skipWaiting());
+self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
