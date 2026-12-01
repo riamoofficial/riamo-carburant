@@ -18,9 +18,7 @@
 
   function startAds(){
     setTimeout(function(){addTag("https://nap5k.com/tag.min.js","12398588")},8000);
-    setTimeout(function(){addTag("https://5gvci.com/act/files/tag.min.js?z=12311830")},15000);
     try{
-      if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(function(){});
     }catch(e){}
     var t0=Date.now(),iv=setInterval(function(){
       var searched=document.querySelectorAll("#list .st").length>0;
