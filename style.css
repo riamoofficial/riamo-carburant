@@ -56,3 +56,6 @@ html,body,button,input,select,h1,h2,b,small,.pr,.place,.status,.drawer a,.st,.sw
 
 /* Espace en bas pour ne pas être gêné par le badge Netlify */
 main{padding-bottom:140px}
+
+.btn.ghost{background:transparent;border:2px solid var(--blue);color:var(--blue);margin-top:10px}
+main{padding-bottom:140px}

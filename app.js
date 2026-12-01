@@ -287,3 +287,28 @@ if("serviceWorker" in navigator){
   window.addEventListener("load",()=>localStorage.getItem("riamoConsent")==="yes" && navigator.serviceWorker.register("/sw.js").catch(()=>{}));
 }
 show("search");
+
+/* ---------- Installation de l'application ---------- */
+(function(){
+  var dp=null;
+  var standalone=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  var btns=[document.getElementById("installApp"),document.getElementById("installBtn")];
+  function hideAll(){btns.forEach(function(b){if(b)b.hidden=true})}
+  if(standalone){hideAll();return}
+  window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e});
+  window.addEventListener("appinstalled",function(){dp=null;hideAll()});
+  async function install(){
+    try{closeDrawer()}catch(e){}
+    if(dp){
+      dp.prompt();
+      try{await dp.userChoice}catch(e){}
+      dp=null;
+    }else{
+      var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+      alert(ios
+        ?"Sur iPhone : appuie sur le bouton Partager, puis « Sur l'écran d'accueil »."
+        :"Ouvre le menu ⋮ de Chrome, puis appuie sur « Installer l'application » (ou « Ajouter à l'écran d'accueil »).");
+    }
+  }
+  btns.forEach(function(b){if(b)b.onclick=install});
+})();
