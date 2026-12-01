@@ -52,7 +52,7 @@
     if(box)box.style.display="none";
 
     var d=document.getElementById("directLink");
-    if(d)d.href="https://uplcm.com/4/12311820";
+    if(d)d.href="https://uplcm.com/4/12398601";
 
     var cs=document.getElementById("cookieSet");
     if(cs)cs.onclick=function(){clear();location.reload()};
