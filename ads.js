@@ -27,7 +27,7 @@
       if(searched&&Date.now()-t0>30000&&ok("lastVig",10)){
         clearInterval(iv);
         mark("lastVig");
-        addTag("https://n6wxm.com/vignette.min.js","12311826");
+        addTag("https://n6wxm.com/vignette.min.js","12398595");
       }
     },5000);
   }
